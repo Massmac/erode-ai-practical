@@ -1,0 +1,16 @@
+###############################
+# Backend (Django)
+###############################
+ErodeProject/.venv/
+ErodeProject/__pycache__/
+ErodeProject/**/*.pyc
+ErodeProject/*.sqlite3
+ErodeProject/hydat.sqlite
+ErodeProject/db.sqlite3
+
+###############################
+# Frontend (React + Vite)
+###############################
+Erode-Frontend/node_modules/
+Erode-Frontend/dist/
+Erode-Frontend/*.log
