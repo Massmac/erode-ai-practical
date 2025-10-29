@@ -24,9 +24,9 @@ Database	HYDAT SQLite	Official hydrometric dataset from ECCC
 # Architecture
 Frontend (React)
 │
-└── Calls Django REST API
+── Calls Django REST API
         │
-        └── Reads HYDAT SQLite (via DB router - read-only)
+        ── Reads HYDAT SQLite (via DB router - read-only)
 
 # Key API Endpoints
 Method	Endpoint	Description
