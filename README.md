@@ -40,7 +40,9 @@ Prerequisites
 - HYDAT SQLite file downloaded and placed in Django project root
 
 # Backend Setup (Django)
+- Download the HYDAT SQLite database from: https://collaboration.cmc.ec.gc.ca/cmc/hydrometrics/www/Hydat_sqlite3_20251014.zip
 - Open ErodeProject
+- Extract the file `hydat.sqlite` and place it in: ErodeProject
 - python -m venv .venv
 - source .venv/bin/activate  # Windows: .venv\Scripts\activate
 - pip install -r requirements.txt
